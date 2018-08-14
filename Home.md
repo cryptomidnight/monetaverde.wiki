@@ -1,1 +1,1 @@
-Welcome to the fantomcoin wiki!
+Welcome to the Monetaverde wiki!
